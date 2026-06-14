@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API_URL =
-  "http://localhost:5000/api/complaints";
+  "https://hostel-management-backend-8c1w.onrender.com/api/complaints";
 
 const getToken = () => {
   const user = JSON.parse(

@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API_URL =
-  "http://localhost:5000/api/students";
+  "https://hostel-management-backend-8c1w.onrender.com/api/students";
 
 const getToken = () => {
   const user =
